@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星穹铁道全员肉变器计划_角色变身计划解析_同人企划全览</title>
+<meta name="description" content="星穹铁道全员肉变器计划专题：整理星穹铁道全员肉变器计划的企划设定、角色变身方案、同人作品与社区讨论，一站式了解这一创意企划的来龙去脉与玩法亮点。">
+<meta name="keywords" content="星穹铁道全员肉变器计划,星穹铁道肉变器,角色变身计划,同人企划">
+<meta name="author" content="星穹铁道全员肉变器计划">
+<meta property="og:title" content="星穹铁道全员肉变器计划_角色变身计划解析_同人企划全览">
+<meta property="og:description" content="星穹铁道全员肉变器计划企划档案：角色变身设定、阶段流程、同人创作与社区玩法一览。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1b2d'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%2338bdf8' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23f5c26b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f1b2d;
+  --ink-2:#1b2b45;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --line:#dde6f2;
+  --text:#1d2939;
+  --muted:#5a6b82;
+  --brand:#1c6fd6;
+  --brand-2:#38bdf8;
+  --accent:#e8a33d;
+  --violet:#6b5bd2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,27,45,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:#bfe3ff;color:#0b2545}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,27,45,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  color:#fff;font-weight:800;font-size:1.02rem;letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:radial-gradient(circle at 30% 30%,var(--brand-2),var(--brand) 55%,#0b2a5a);
+  display:grid;place-items:center;color:#06121f;font-weight:900;font-size:.9rem;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  color:#cfdcee;font-size:.92rem;padding:.5rem .72rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(56,189,248,.16);color:#fff;text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf3ff;
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(56,189,248,.26),transparent 60%),
+    radial-gradient(700px 380px at 92% 20%,rgba(107,91,210,.32),transparent 62%),
+    linear-gradient(160deg,#0f1b2d,#16253f 55%,#122036);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;padding:4rem 0 4.2rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4vw,2.85rem);line-height:1.3;margin:.6rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:2px;
+  color:#9fd4ff;border:1px solid rgba(159,212,255,.35);padding:.3rem .8rem;border-radius:999px;text-transform:uppercase;
+}
+.hero p.lead{color:#c5d6ea;font-size:1.02rem;max-width:56ch;margin:0 0 1.6rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.25rem;
+  font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#2a80e6;transform:translateY(-2px);box-shadow:0 12px 24px rgba(28,111,214,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf3ff;border-color:rgba(255,255,255,.25)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);text-decoration:none}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);background:#0c1728;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div span{display:block;font-size:1.5rem;font-weight:800;color:var(--accent)}
+.hero-stats div small{color:#a9bdd6;font-size:.8rem;letter-spacing:.5px}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:74ch;margin-bottom:1.9rem}
+.section-head .kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.35rem 0 .7rem;color:var(--ink);line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#ffffff;border-block:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(15,27,45,.13);border-color:#bcd8f5}
+.card h3{margin:.2rem 0 .55rem;font-size:1.06rem;color:var(--ink)}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .tagline{font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:1px}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e6f2ff,#d3ecff);color:var(--brand);font-weight:900;margin-bottom:.85rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;color:var(--muted);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .35rem .3rem .95rem;flex:1;min-width:220px;max-width:340px;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.9rem;background:transparent;color:var(--text);padding:.35rem 0}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.84rem;cursor:pointer;font-weight:700;
+}
+.search-box button:hover{background:#2a80e6}
+.result-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.empty-note{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);font-size:.92rem;text-align:center}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step .num{
+  width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--accent);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-bottom:.8rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#0c1728}
+.split figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.list-check{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+.list-check li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--muted)}
+.list-check li::before{
+  content:"✦";color:var(--brand);font-weight:900;line-height:1.6;flex:none;
+}
+
+/* gallery */
+.gallery{display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+.shot{
+  position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+  background:#0c1728;transition:transform .22s,box-shadow .22s;
+}
+.shot:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(15,27,45,.16)}
+.shot img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .4s}
+.shot:hover img{transform:scale(1.06)}
+.shot figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.85rem .95rem;
+  background:linear-gradient(transparent,rgba(7,16,29,.92));color:#eaf3ff;font-size:.86rem;font-weight:600;
+}
+
+/* faq */
+.faq{display:grid;gap:.75rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.1rem .2rem;
+  overflow:hidden;
+}
+details[open]{border-color:#a9cdf3;box-shadow:0 8px 22px rgba(15,27,45,.07)}
+summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.96rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:900}
+details[open] summary::after{content:"－"}
+details .answer{padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.92rem}
+
+/* actions */
+.actions-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1rem;font-size:.88rem;color:var(--ink);cursor:pointer;font-weight:600;
+  transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act .cnt{font-variant-numeric:tabular-nums;font-weight:800}
+
+/* news */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.news-item{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#bcd8f5;box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item .date{
+  flex:none;width:64px;text-align:center;background:#eef6ff;border-radius:12px;padding:.5rem .2rem;color:var(--brand);
+}
+.news-item .date b{display:block;font-size:1.15rem;line-height:1.2}
+.news-item .date span{font-size:.72rem;color:var(--muted)}
+.news-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--ink)}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* cta band */
+.cta{
+  margin:0;padding:2.6rem 0;
+  background:linear-gradient(120deg,#12305c,#1c6fd6 65%,#38bdf8);
+  color:#fff;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{margin:0 0 1.3rem;color:#dbeafc;max-width:62ch}
+
+/* footer */
+.site-footer{background:var(--ink);color:#a9bdd6;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer a{color:#a9bdd6}
+.site-footer a:hover{color:var(--brand-2);text-decoration:none}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f92ab;
+}
+
+/* toast / modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,18,32,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:210;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem;color:var(--ink)}
+.modal p{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
+.modal textarea,.modal input[type="email"]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;
+  font-family:inherit;font-size:.92rem;color:var(--text);background:#fbfdff;margin-bottom:.8rem;resize:vertical;
+}
+.modal textarea:focus,.modal input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2)}
+.modal-close{
+  float:right;border:0;background:#eef4fb;color:var(--ink);width:32px;height:32px;border-radius:50%;
+  cursor:pointer;font-size:1rem;font-weight:800;
+}
+.modal-close:hover{background:#dbe8f7}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:900;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:190;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:rgba(15,27,45,.98);padding:.6rem .9rem 1rem;gap:.2rem;
+    display:none;border-bottom:1px solid rgba(255,255,255,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;font-size:.95rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.news,.split,.gallery,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero-stats{gap:1.2rem}
+  .hero-stats div span{font-size:1.25rem}
+}
+@media (max-width:480px){
+  .btn{width:100%;justify-content:center}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">星</span>
+      <span>星穹铁道全员肉变器计划</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="页面导航">
+      <a href="#about">企划解读</a>
+      <a href="#roles">角色档案</a>
+      <a href="#flow">变身流程</a>
+      <a href="#gallery">作品画廊</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">参与方式</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">同人企划 · 角色变身</span>
+        <h1>星穹铁道全员肉变器计划：<em>一次覆盖全角色的变身企划</em></h1>
+        <p class="lead">星穹铁道全员肉变器计划，是把列车组的众多角色逐一纳入同一套变身设定的创意企划。本文以角色档案、变身流程、作品画廊与社区玩法为主线，完整梳理星穹铁道全员肉变器计划的设定逻辑、创作要点与参与入口，帮助初次接触的读者快速看懂这一企划的结构与趣味所在。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#roles">查看角色档案</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><span>4</span><small>变身阶段设定</small></div>
+          <div><span>12+</span><small>入选角色档案</small></div>
+          <div><span>6</span><small>创作赛道方向</small></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=70" alt="星穹铁道全员肉变器计划的星空主题视觉，使用机械装置与轨道光点表现角色变身的舞台感" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">PLAN OVERVIEW</span>
+        <h2>什么是星穹铁道全员肉变器计划</h2>
+        <p>星穹铁道全员肉变器计划的核心并不复杂：设定一台可以改写外形与体质的装置，让星穹铁道中的角色按批次进入装置，经历外观变化、能力重排、性格放大等环节，最终形成一套统一而又有区别的变身结果。企划强调“全员”，因此每加入一位角色，就意味着补充一组新的参数与一段新的变身故事。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge">设</div>
+          <span class="tagline">SETTING</span>
+          <h3>统一设定框架</h3>
+          <p>星穹铁道全员肉变器计划先确定一台装置的基础规则，包括能量来源、操作界面与冷却时间，所有角色都必须遵循同一套规则进入变身流程，避免风格割裂。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">角</div>
+          <span class="tagline">CHARACTER</span>
+          <h3>角色差异化参数</h3>
+          <p>在统一框架下，每位角色的属性、体型、服装与技能都会生成独立参数。星穹铁道全员肉变器计划鼓励创作者为角色设计专属变身关键词，让差异成为看点。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">行</div>
+          <span class="tagline">ACTION</span>
+          <h3>可执行的动作设计</h3>
+          <p>变身不是静态换装，星穹铁道全员肉变器计划要求每次变身都配有连贯的动作序列：启动装置、能量灌注、形态过渡与稳定成型，画面节奏因此更有故事性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ROLE ARCHIVE</span>
+        <h2>星穹铁道全员肉变器计划角色档案</h2>
+        <p>以下档案按变身方向归类，每位角色对应一条独立的变身路线。你可以按方向筛选，或直接输入角色名、关键词进行检索，快速定位自己关心的条目。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="strategy" type="button">智斗型</button>
+        <button class="chip" data-filter="star" type="button">星域型</button>
+        <button class="chip" data-filter="cyber" type="button">机械型</button>
+        <button class="chip" data-filter="nature" type="button">自然型</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索角色或变身关键词" aria-label="搜索角色档案">
+          <button id="searchBtn" type="button">检索</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共显示 8 条角色档案。</p>
+
+      <div class="grid grid-3" id="roleGrid">
+        <article class="card" data-cat="strategy" data-key="智斗 星核 分析 冷静 战术">
+          <span class="tagline">智斗型</span>
+          <h3>星核分析官</h3>
+          <p>变身方向偏向感知强化，外形优化为轻装式护目装置与战术外套。进入装置后，其逻辑推演速度明显提升，适合承担变身流程中的指挥位置。</p>
+        </article>
+        <article class="card" data-cat="star" data-key="星域 巡视 光 长线 观测">
+          <span class="tagline">星域型</span>
+          <h3>星域巡视者</h3>
+          <p>变身关键词是“长线观测”，形态变化体现在披风展开与光点环绕。星穹铁道全员肉变器计划为其设定了较长的充能时间，换取持续范围的观测能力。</p>
+        </article>
+        <article class="card" data-cat="cyber" data-key="机械 引擎 齿轮 能量 装甲">
+          <span class="tagline">机械型</span>
+          <h3>引擎装甲师</h3>
+          <p>典型的机械方向变身体验，手臂与背部装甲会随能量灌注逐段展开。装置冷却结束后可二次启动，形成叠加装甲的效果。</p>
+        </article>
+        <article class="card" data-cat="nature" data-key="自然 植物 治愈 生长 生态">
+          <span class="tagline">自然型</span>
+          <h3>生态播种者</h3>
+          <p>以生态复苏为变身主轴，外形加入叶片与藤蔓元素。该角色在星穹铁道全员肉变器计划中承担修复型职责，适合配合其他角色完成组合变身。</p>
+        </article>
+        <article class="card" data-cat="strategy" data-key="情报 记忆 数据 检索 记录">
+          <span class="tagline">智斗型</span>
+          <h3>记忆检索士</h3>
+          <p>变身后可调取记忆碎片并整理成条目，装置界面会同步显示检索进度。该设定要求创作者注意信息量与画面可读性的平衡。</p>
+        </article>
+        <article class="card" data-cat="cyber" data-key="机械 轨道 运行 维护 巡检">
+          <span class="tagline">机械型</span>
+          <h3>轨道维护者</h3>
+          <p>星穹铁道全员肉变器计划中少见的实用方向，变身形态强调工具整合与结构稳定，常用于呈现装置本身的工作原理与维护环节。</p>
+        </article>
+        <article class="card" data-cat="star" data-key="星域 引力 奇点 计算 空间">
+          <span class="tagline">星域型</span>
+          <h3>奇点演算者</h3>
+          <p>以空间计算为变身核心，形态过渡阶段会出现短暂的光线折叠效果。该角色档案常被用来展示星穹铁道全员肉变器计划的高阶参数。</p>
+        </article>
+        <article class="card" data-cat="nature" data-key="自然 风 云 气候 流转">
+          <span class="tagline">自然型</span>
+          <h3>气候流转者</h3>
+          <p>变身过程中伴随气流变化，服装与发色会随阶段改变。创作者可以在同一段动作里呈现三种不同配色，强化星穹铁道全员肉变器计划的阶段感。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的角色档案，请更换关键词后重试，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">TRANSFORM FLOW</span>
+        <h2>四阶段变身流程</h2>
+        <p>星穹铁道全员肉变器计划的变身流程被拆成四个固定阶段，所有角色共用同一套节奏。理解这四个阶段之后，无论是写设定还是画分镜，都能保证呈现方式的一致与清晰。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>启动与扫描</h3>
+          <p>角色进入装置，界面扫描身体参数与属性标签，确定本次变身的容量上限。此阶段画面以界面文字与扫描光为主。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>能量灌注</h3>
+          <p>装置开始注能，亮度与声音逐渐增强。星穹铁道全员肉变器计划要求此阶段至少出现一次可见的能量流动线索，方便读者判断进度。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>形态过渡</h3>
+          <p>外形、服装与配件依次改变，过渡顺序遵循由内到外的原则：先体质，再服装，最后是随身道具。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>稳定成型</h3>
+          <p>变身结束后进入稳定期，装置输出完成报告并进入冷却。角色可在此阶段展示新形态的特征动作。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="星穹铁道全员肉变器计划变身流程示意场景，夜色中的光轨与装置轮廓" width="900" height="563" loading="lazy">
+        </figure>
+        <div>
+          <h3 style="color:var(--ink);margin-top:0">流程设定的三条原则</h3>
+          <p style="color:var(--muted)">为了让星穹铁道全员肉变器计划的变身过程经得起反复观看，企划总结出三条通用原则，供创作者在文字与画面表达中共同遵守。</p>
+          <ul class="list-check">
+            <li><strong>节奏可读：</strong>每个阶段有明确的起止信号，读者不必猜测进度。</li>
+            <li><strong>变化可解释：</strong>任何外形改动都应能在角色档案中找到对应参数。</li>
+            <li><strong>结果可延续：</strong>变身完成后的形态要能支撑后续剧情或互动，而不是一次性的展示。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">GALLERY</span>
+        <h2>作品画廊与创作方向</h2>
+        <p>星穹铁道全员肉变器计划的同人产出覆盖插画、分镜、设定图、短文与装置设计等多个方向。以下展示的是常见创作赛道的代表场景，供参与者选择切入点。</p>
+      </div>
+      <div class="grid-2 gallery">
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="星穹铁道全员肉变器计划插画赛道：星云背景下的变身光效" width="800" height="600" loading="lazy">
+          <figcaption>插画赛道 · 变身光效演绎</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="星穹铁道全员肉变器计划设定图赛道：装置结构与参数面板展示" width="800" height="600" loading="lazy">
+          <figcaption>设定图赛道 · 装置结构说明</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="星穹铁道全员肉变器计划分镜赛道：连续动作的镜头排布" width="800" height="600" loading="lazy">
+          <figcaption>分镜赛道 · 四阶段连续动作</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1462332420958-a05d1e002413?auto=format&fit=crop&w=800&q=70" alt="星穹铁道全员肉变器计划短文赛道：以星空为背景的角色变身叙事" width="800" height="600" loading="lazy">
+          <figcaption>短文赛道 · 变身叙事片段</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">UPDATES</span>
+        <h2>企划动态与社区讨论</h2>
+        <p>星穹铁道全员肉变器计划的推进节奏由参与者共同决定。以下是近期在社区中被讨论较多的几个方向，涉及设定补充、作品征集与跨界联动设想。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="date"><b>12/01</b><span>2026</span></div>
+          <div>
+            <h3>新增“冷却机制”统一说明</h3>
+            <p>为避免同一角色在短时间内反复变身，星穹铁道全员肉变器计划补充了冷却时间的统一说明，并给出三种不同能量等级的时长参考。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date"><b>11/26</b><span>2026</span></div>
+          <div>
+            <h3>组合变身提案征集启动</h3>
+            <p>两位及以上角色同时进入装置的组合变身成为新热点，社区开始收集可共用的能量接口方案与视觉一致性建议。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date"><b>11/19</b><span>2026</span></div>
+          <div>
+            <h3>装置界面视觉规范更新</h3>
+            <p>企划发布了新版界面视觉规范，统一了扫描线、参数标签与完成报告的排版方式，方便不同创作者的作品保持辨识度。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date"><b>11/08</b><span>2026</span></div>
+          <div>
+            <h3>自然型角色补完计划</h3>
+            <p>自然型路线在早期相对薄弱，本次补完计划集中整理了生态、气候与生长三个子方向的参数，使星穹铁道全员肉变器计划的角色覆盖更均衡。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="actions-row">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">♥ 点赞 <span class="cnt" id="likeCount">128</span></button>
+        <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏企划</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act" id="joinBtn" type="button">✉ 投稿入口</button>
+        <button class="act" id="reportBtn" type="button">⚑ 反馈建议</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于星穹铁道全员肉变器计划的常见问答</h2>
+        <p>以下问题来自参与者最常提出的疑问，涵盖企划定位、角色选择、创作规范与参与门槛等方面。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>星穹铁道全员肉变器计划是官方企划吗？</summary>
+          <div class="answer">星穹铁道全员肉变器计划属于社区自发的同人创意企划，围绕角色变身这一主题展开设定与创作。页面中的角色档案、流程说明与作品方向，都是参与者共同维护的内容，与游戏官方公告相互独立。</div>
+        </details>
+        <details>
+          <summary>参与需要具备绘画能力吗？</summary>
+          <div class="answer">不需要。星穹铁道全员肉变器计划的参与方式包括插画、分镜、设定图、短文描写、装置界面设计以及纯文字的角色参数整理。只要能为某位角色写出一条清晰、可读的变身路线，就算完成了一次有效参与。</div>
+        </details>
+        <details>
+          <summary>为什么强调“全员”这两个字？</summary>
+          <div class="answer">“全员”是星穹铁道全员肉变器计划与其他单人变身设定的关键区别。它要求参与者不断补充尚未覆盖的角色，同时保证所有角色遵守同一套规则，最终形成一份完整、可横向比较的角色变身档案库。</div>
+        </details>
+        <details>
+          <summary>变身结果可以中途改动吗？</summary>
+          <div class="answer">可以，但建议保留改动理由。星穹铁道全员肉变器计划鼓励创作者在档案中记录参数调整的过程，包括改动原因、替换的配件与新的能力平衡点，这样整套设定在后续引用时才不会产生矛盾。</div>
+        </details>
+        <details>
+          <summary>组合变身与单角色变身有什么区别？</summary>
+          <div class="answer">组合变身需要两位及以上角色共用装置能量，因此会引入能量分配、接口兼容与冷却同步三个新变量。星穹铁道全员肉变器计划建议组合变身至少提前写好接口说明，避免画面中出现逻辑难以自洽的能量流动。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">HOW TO JOIN</span>
+        <h2>加入星穹铁道全员肉变器计划的三种方式</h2>
+        <p>无论你擅长画面表达、文字叙事还是规则梳理，都能在这个企划里找到合适的位置。以下三种路径覆盖了绝大多数参与需求。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge">A</div>
+          <h3>补充角色档案</h3>
+          <p>挑选一位尚未入选的角色，按四阶段流程写出变身方案，标注属性、外形变化与能力上限。这是星穹铁道全员肉变器计划最基础也最受欢迎的参与方式。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">B</div>
+          <h3>完善装置设定</h3>
+          <p>专注装置本身：能量来源、操作界面、故障率、冷却时间与维护方式。你的补充会让整套变身规则更加完整，也能为其他创作者提供参考。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">C</div>
+          <h3>产出视觉作品</h3>
+          <p>以插画、分镜或动态概念图的形式呈现某一段变身过程，重点在于阶段感的清晰表达，让读者不用文字说明也能看懂进度。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.5rem;color:var(--muted);font-size:.94rem">参与前建议先通读本页的角色档案与流程说明，确认自己的方案与既有设定不冲突。若发现条目之间出现矛盾，可通过页面下方的反馈入口提交建议，社区会统一校订后再更新档案。</p>
+    </div>
+  </section>
+
+</main>
+
+<section class="cta" aria-labelledby="ctaTitle">
+  <div class="wrap">
+    <h2 id="ctaTitle">把下一位角色送进装置</h2>
+    <p>星穹铁道全员肉变器计划仍在持续扩充角色数量。若你已经有了新的变身构想，现在就可以通过投稿入口提交，让方案进入下一轮档案整理。</p>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="ctaJoin" type="button">立即投稿</button>
+      <a class="btn btn-ghost" href="#roles">浏览角色档案</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>星穹铁道全员肉变器计划</h3>
+        <p style="margin:0">以角色为核心的同人创意企划专题页，整理星穹铁道全员肉变器计划的设定框架、角色档案、变身流程与社区动态，为参与者提供统一的参考入口。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">企划解读</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#flow">变身流程</a></li>
+          <li><a href="#gallery">作品画廊</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与与反馈</h3>
+        <ul class="footer-links">
+          <li><a href="#join">参与方式</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><button class="act" id="footerCopy" type="button" style="padding:.3rem .8rem">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星穹铁道全员肉变器计划 · 同人企划专题</span>
+      <span>内容由社区创作者共同维护</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <button class="modal-close" id="joinClose" type="button" aria-label="关闭投稿窗口">✕</button>
+    <h3 id="joinModalTitle">投稿入口</h3>
+    <p>填写角色名与一句变身关键词，即可进入星穹铁道全员肉变器计划的下一轮档案整理。</p>
+    <input type="email" id="joinEmail" placeholder="你的联系邮箱（选填）" aria-label="联系邮箱">
+    <textarea id="joinText" rows="4" placeholder="例如：星核分析官 / 关键词：感知强化、战术推演" aria-label="投稿内容"></textarea>
+    <button class="btn btn-primary" id="joinSubmit" type="button">提交投稿</button>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal">
+    <button class="modal-close" id="reportClose" type="button" aria-label="关闭反馈窗口">✕</button>
+    <h3 id="reportModalTitle">反馈与建议</h3>
+    <p>如果你发现档案条目之间存在矛盾，或希望补充某位角色的变身方向，可以在这里留言。</p>
+    <textarea id="reportText" rows="4" placeholder="请描述具体条目与建议修改点" aria-label="反馈内容"></textarea>
+    <button class="btn btn-primary" id="reportSubmit" type="button">发送反馈</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var match = navLinks.find(function(a){
+            return a.getAttribute('href') === '#' + en.target.id;
+          });
+          if(match){ match.classList.add('active'); }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 角色档案筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roleGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKey = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = okCat && okKey;
+      card.style.display = show ? '' : 'none';
+      if(show){ shown++; }
+    });
+    resultNote.textContent = q
+      ? '关键词“' + searchInput.value.trim() + '”匹配到 ' + shown + ' 条角色档案。'
+      : '共显示 ' + shown + ' 条角色档案。';
+    emptyNote.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilters);
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '已为星穹铁道全员肉变器计划点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏企划' : '☆ 收藏企划';
+    showToast(on ? '企划已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同好');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('链接已复制，可分享给同好');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('footerCopy').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({
+        title: '星穹铁道全员肉变器计划',
+        text: '星穹铁道全员肉变器计划：角色档案、变身流程与作品画廊一览。',
+        url: url
+      }).catch(function(){});
+    } else {
+      showToast('请复制地址栏链接分享本页');
+    }
+  });
+
+  /* 模态框：投稿 */
+  var joinModal = document.getElementById('joinModal');
+  function openModal(m){ m.classList.add('show'); }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.getElementById('joinBtn').addEventListener('click', function(){ openModal(joinModal); });
+  document.getElementById('ctaJoin').addEventListener('click', function(){ openModal(joinModal); });
+  document.getElementById('joinClose').addEventListener('click', function(){ closeModal(joinModal); });
+  document.getElementById('joinSubmit').addEventListener('click', function(){
+    var text = document.getElementById('joinText').value.trim();
+    if(!text){
+      showToast('请先填写角色名与变身关键词');
+      return;
+    }
+    document.getElementById('joinText').value = '';
+    document.getElementById('joinEmail').value = '';
+    closeModal(joinModal);
+    showToast('投稿已收到，将进入下一轮档案整理');
+  });
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal){ closeModal(joinModal); }
+  });
+
+  /* 模态框：反馈 */
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal(reportModal); });
+  document.getElementById('reportClose').addEventListener('click', function(){ closeModal(reportModal); });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var text = document.getElementById('reportText').value.trim();
+    if(!text){
+      showToast('请填写具体的反馈内容');
+      return;
+    }
+    document.getElementById('reportText').value = '';
+    closeModal(reportModal);
+    showToast('反馈已提交，感谢你的补充');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal){ closeModal(reportModal); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(joinModal);
+      closeModal(reportModal);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "星穹铁道全员肉变器计划",
+      "url": "./",
+      "description": "星穹铁道全员肉变器计划专题：整理角色变身设定、变身流程、角色档案与同人作品方向。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "星穹铁道全员肉变器计划",
+      "alternateName": "星穹铁道肉变器企划",
+      "description": "由社区创作者共同维护的星穹铁道全员肉变器计划同人企划专题。"
+    },
+    {
+      "@type": "Article",
+      "headline": "星穹铁道全员肉变器计划_角色变身计划解析_同人企划全览",
+      "about": "星穹铁道全员肉变器计划",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {"@type": "Organization", "name": "星穹铁道全员肉变器计划"},
+      "publisher": {"@id": "#organization"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "星穹铁道全员肉变器计划是官方企划吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "星穹铁道全员肉变器计划属于社区自发的同人创意企划，围绕角色变身主题展开设定与创作，与游戏官方公告相互独立。"}
+        },
+        {
+          "@type": "Question",
+          "name": "参与需要具备绘画能力吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不需要。可以参与插画、分镜、设定图、短文描写与角色参数整理等多种形式。"}
+        },
+        {
+          "@type": "Question",
+          "name": "为什么强调全员两个字？",
+          "acceptedAnswer": {"@type": "Answer", "text": "全员要求在统一规则下持续补充尚未覆盖的角色，形成完整且可横向比较的角色变身档案库。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
